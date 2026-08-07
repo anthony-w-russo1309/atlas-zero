@@ -1,0 +1,20 @@
+{
+    "data": "07/08/2026 16:05",
+    "oportunidades": [
+        {
+            "tema": "Inteligência Artificial",
+            "potencial": 9,
+            "motivo": "Mercado em crescimento"
+        },
+        {
+            "tema": "Automação de tarefas",
+            "potencial": 8,
+            "motivo": "Empresas buscando eficiência"
+        },
+        {
+            "tema": "Educação online",
+            "potencial": 7,
+            "motivo": "Demanda constante"
+        }
+    ]
+}

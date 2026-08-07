@@ -1,0 +1,64 @@
+{
+    "educacao": {
+        "termos": [
+            "curso",
+            "aprender",
+            "formacao",
+            "certificado"
+        ],
+        "monetizacao": [
+            "Hotmart",
+            "Udemy",
+            "cursos proprios"
+        ],
+        "potencial": 8
+    },
+
+    "software": {
+        "termos": [
+            "software",
+            "aplicativo",
+            "plataforma",
+            "automacao",
+            "ia",
+            "online"
+        ],
+        "monetizacao": [
+            "afiliado SaaS",
+            "revenda",
+            "assinatura"
+        ],
+        "potencial": 9
+    },
+
+    "produtos_fisicos": {
+        "termos": [
+            "comprar",
+            "preco",
+            "review",
+            "melhor",
+            "ferramenta"
+        ],
+        "monetizacao": [
+            "Amazon",
+            "Mercado Livre",
+            "Shopee"
+        ],
+        "potencial": 7
+    },
+
+    "financas": {
+        "termos": [
+            "dolar",
+            "investir",
+            "tesouro",
+            "ações",
+            "bitcoin"
+        ],
+        "monetizacao": [
+            "afiliado financeiro",
+            "conteudo"
+        ],
+        "potencial": 8
+    }
+}

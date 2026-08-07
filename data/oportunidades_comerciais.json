@@ -1,0 +1,281 @@
+[
+    {
+        "busca": "vale a pena comprar dolar hoje",
+        "origem": "Google Suggest",
+        "data": "07/08/2026",
+        "score": 55,
+        "categoria": "alta intenção",
+        "monetizacao": [
+            "afiliado financeiro",
+            "conteudo"
+        ],
+        "mercado": "financas",
+        "potencial_mercado": 8
+    },
+    {
+        "busca": "curso de ingles",
+        "origem": "Google Suggest",
+        "data": "07/08/2026",
+        "score": 40,
+        "categoria": "alta intenção",
+        "monetizacao": [
+            "Hotmart",
+            "Udemy",
+            "cursos proprios"
+        ],
+        "mercado": "educacao",
+        "potencial_mercado": 8
+    },
+    {
+        "busca": "curso de eletricista",
+        "origem": "Google Suggest",
+        "data": "07/08/2026",
+        "score": 40,
+        "categoria": "alta intenção",
+        "monetizacao": [
+            "Hotmart",
+            "Udemy",
+            "cursos proprios"
+        ],
+        "mercado": "educacao",
+        "potencial_mercado": 8
+    },
+    {
+        "busca": "curso de vigilante",
+        "origem": "Google Suggest",
+        "data": "07/08/2026",
+        "score": 40,
+        "categoria": "alta intenção",
+        "monetizacao": [
+            "Hotmart",
+            "Udemy",
+            "cursos proprios"
+        ],
+        "mercado": "educacao",
+        "potencial_mercado": 8
+    },
+    {
+        "busca": "curso de administração",
+        "origem": "Google Suggest",
+        "data": "07/08/2026",
+        "score": 40,
+        "categoria": "alta intenção",
+        "monetizacao": [
+            "Hotmart",
+            "Udemy",
+            "cursos proprios"
+        ],
+        "mercado": "educacao",
+        "potencial_mercado": 8
+    },
+    {
+        "busca": "curso de excel",
+        "origem": "Google Suggest",
+        "data": "07/08/2026",
+        "score": 40,
+        "categoria": "alta intenção",
+        "monetizacao": [
+            "Hotmart",
+            "Udemy",
+            "cursos proprios"
+        ],
+        "mercado": "educacao",
+        "potencial_mercado": 8
+    },
+    {
+        "busca": "curso de empilhadeira",
+        "origem": "Google Suggest",
+        "data": "07/08/2026",
+        "score": 40,
+        "categoria": "alta intenção",
+        "monetizacao": [
+            "Hotmart",
+            "Udemy",
+            "cursos proprios"
+        ],
+        "mercado": "educacao",
+        "potencial_mercado": 8
+    },
+    {
+        "busca": "curso de oratória",
+        "origem": "Google Suggest",
+        "data": "07/08/2026",
+        "score": 40,
+        "categoria": "alta intenção",
+        "monetizacao": [
+            "afiliado SaaS",
+            "revenda",
+            "assinatura"
+        ],
+        "mercado": "software",
+        "potencial_mercado": 9
+    },
+    {
+        "busca": "curso de informática",
+        "origem": "Google Suggest",
+        "data": "07/08/2026",
+        "score": 40,
+        "categoria": "alta intenção",
+        "monetizacao": [
+            "Hotmart",
+            "Udemy",
+            "cursos proprios"
+        ],
+        "mercado": "educacao",
+        "potencial_mercado": 8
+    },
+    {
+        "busca": "curso de ia",
+        "origem": "Google Suggest",
+        "data": "07/08/2026",
+        "score": 40,
+        "categoria": "alta intenção",
+        "monetizacao": [
+            "afiliado SaaS",
+            "revenda",
+            "assinatura"
+        ],
+        "mercado": "software",
+        "potencial_mercado": 9
+    },
+    {
+        "busca": "curso de marketing digital",
+        "origem": "Google Suggest",
+        "data": "07/08/2026",
+        "score": 40,
+        "categoria": "alta intenção",
+        "monetizacao": [
+            "Hotmart",
+            "Udemy",
+            "cursos proprios"
+        ],
+        "mercado": "educacao",
+        "potencial_mercado": 8
+    },
+    {
+        "busca": "ferramenta para tirar rejunte",
+        "origem": "Google Suggest",
+        "data": "07/08/2026",
+        "score": 40,
+        "categoria": "alta intenção",
+        "monetizacao": [
+            "Amazon",
+            "Mercado Livre",
+            "Shopee"
+        ],
+        "mercado": "produtos_fisicos",
+        "potencial_mercado": 7
+    },
+    {
+        "busca": "ferramenta para cortar madeira",
+        "origem": "Google Suggest",
+        "data": "07/08/2026",
+        "score": 40,
+        "categoria": "alta intenção",
+        "monetizacao": [
+            "Amazon",
+            "Mercado Livre",
+            "Shopee"
+        ],
+        "mercado": "produtos_fisicos",
+        "potencial_mercado": 7
+    },
+    {
+        "busca": "ferramenta para apertar torneira",
+        "origem": "Google Suggest",
+        "data": "07/08/2026",
+        "score": 40,
+        "categoria": "alta intenção",
+        "monetizacao": [
+            "Amazon",
+            "Mercado Livre",
+            "Shopee"
+        ],
+        "mercado": "produtos_fisicos",
+        "potencial_mercado": 7
+    },
+    {
+        "busca": "ferramenta para desamassar carro",
+        "origem": "Google Suggest",
+        "data": "07/08/2026",
+        "score": 40,
+        "categoria": "alta intenção",
+        "monetizacao": [
+            "Amazon",
+            "Mercado Livre",
+            "Shopee"
+        ],
+        "mercado": "produtos_fisicos",
+        "potencial_mercado": 7
+    },
+    {
+        "busca": "ferramenta para fazer rosca",
+        "origem": "Google Suggest",
+        "data": "07/08/2026",
+        "score": 40,
+        "categoria": "alta intenção",
+        "monetizacao": [
+            "Amazon",
+            "Mercado Livre",
+            "Shopee"
+        ],
+        "mercado": "produtos_fisicos",
+        "potencial_mercado": 7
+    },
+    {
+        "busca": "ferramenta para sacar homocinética",
+        "origem": "Google Suggest",
+        "data": "07/08/2026",
+        "score": 40,
+        "categoria": "alta intenção",
+        "monetizacao": [
+            "Amazon",
+            "Mercado Livre",
+            "Shopee"
+        ],
+        "mercado": "produtos_fisicos",
+        "potencial_mercado": 7
+    },
+    {
+        "busca": "ferramenta para abrir relogio",
+        "origem": "Google Suggest",
+        "data": "07/08/2026",
+        "score": 40,
+        "categoria": "alta intenção",
+        "monetizacao": [
+            "Amazon",
+            "Mercado Livre",
+            "Shopee"
+        ],
+        "mercado": "produtos_fisicos",
+        "potencial_mercado": 7
+    },
+    {
+        "busca": "ferramenta para cavar buraco",
+        "origem": "Google Suggest",
+        "data": "07/08/2026",
+        "score": 40,
+        "categoria": "alta intenção",
+        "monetizacao": [
+            "Amazon",
+            "Mercado Livre",
+            "Shopee"
+        ],
+        "mercado": "produtos_fisicos",
+        "potencial_mercado": 7
+    },
+    {
+        "busca": "ferramenta para tirar parafuso espanado",
+        "origem": "Google Suggest",
+        "data": "07/08/2026",
+        "score": 40,
+        "categoria": "alta intenção",
+        "monetizacao": [
+            "Amazon",
+            "Mercado Livre",
+            "Shopee"
+        ],
+        "mercado": "produtos_fisicos",
+        "potencial_mercado": 7
+    }
+]
